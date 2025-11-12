@@ -1,0 +1,105 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #000217; 
+    display: flex;
+    margin: auto;
+    align-items: center;
+    width: 100%;
+    height: 110px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+/*logo inicio*/
+.logo img { 
+    position: absolute;
+    height: 55px;
+    margin-left: 80px;
+    margin-top: 13px;
+}
+
+header nav{ 
+    flex-grow: 2;
+    position: relative;
+
+}
+nav ul {
+    width: 96%;
+    height: 80px;
+    list-style: none;
+    justify-content: right;
+    gap: 5%;
+    display: flex;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 16px ;
+    font-weight: 400;
+    background: #000217;
+    
+}
+
+nav ul li a {
+display: block;
+padding: 30px 20px;
+color: #c5f1f1;
+text-decoration: none;
+}
+nav ul li a:hover {
+    color: #0abbf1;
+    background-color: #444;
+}
+
+main{
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    align-items: center;
+    background-image: url(../imagenes/fondotec.jpeg);
+    background-position:center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+main::before{
+    content:"";
+    position:absolute;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.8);
+}
+.container{
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    /* background-color:#adaddd81; */
+    width: 70%;
+    margin-top: 2%;
+    margin-bottom: 35px;
+    padding: 1%;
+}
+.btn_clase {
+    display: flex;
+    height: 35px;
+    padding: 12px 60px;
+    background-color: #022041; 
+    color: #fff;
+    font-size: 19px;
+    font-weight: 400;
+    text-decoration: none;
+    border-radius: 6px;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    justify-content: center;
+    margin-top: 0.5%;
+    margin-bottom: 0.5%;
+}
+
+.btn_clase:hover {
+    background-color: #016b79; 
+    transform: scale(1.01);
+}

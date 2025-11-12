@@ -1,0 +1,409 @@
+*{
+    padding: 0;
+    margin:0;
+}
+
+header {
+    background-color: #000217; 
+    display: flex;
+    margin: auto;
+    align-items: center;
+    width: 100%;
+    height: 110px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+/*logo inicio*/
+.logo img { 
+    position: absolute;
+    height: 55px;
+    margin-left: 80px;
+    margin-top: 13px;
+}
+
+/*Menú header y desplegable */
+header nav{ 
+    flex-grow: 2;
+    position: relative;
+
+}
+nav ul {
+    width: 96%;
+    height: 80px;
+    list-style: none;
+    justify-content: right;
+    gap: 5%;
+    display: flex;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 16px ;
+    font-weight: 400;
+    
+    background: #000217;
+    
+}
+
+nav ul li a {
+display: block;
+padding: 30px 20px;
+color: #c5f1f1;
+text-decoration: none;
+}
+nav ul li a:hover {
+    color: #0abbf1;
+    background-color: #444;
+}
+nav ul li ul {
+    display: none;
+    position:absolute;
+    top: 100%;
+    right: 0%;
+    height: 80px;
+    width: 100%;
+    padding-top: 30px;
+    flex-direction: row; 
+    white-space: nowrap;
+    justify-content: center; 
+}
+nav ul li ul li {
+    display: inline-block;
+}
+nav ul li ul li a {
+    padding: 20px 15px;
+}
+nav ul li:hover ul {
+display: flex; 
+}
+
+main{
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    align-items: center;
+    background-image: url(../imagenes/fondotec.jpeg);
+    background-position:center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+main::before{
+    content:"";
+    position:absolute;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.8);
+}
+main h1{
+    margin: 3% 3% 5% 3%;
+    position: relative;
+    width: 80%;
+    color: #caf0f0;
+    font-size: 30px;
+    font-weight: 500;
+}
+main h1 strong{
+    color: #00eded;
+    font-size: 35px;
+}
+.container{
+    display: flex;
+    position: relative;
+    justify-content: center;
+    width: 97%;
+    padding: 1%;
+    /* background-color: #caf0f0; */
+    margin-bottom: 5%;
+}
+.caja_de_texto{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 99%;
+    /* background-color:#1c66c2; */
+}
+.caja_de_texto .titulo_programacion{
+    width: 20%;
+    display: flex;
+    /* background-color: #c5f1f1; */
+    text-align: left;
+    margin-right: 75%;
+    margin-bottom: 2%;
+    color: #d1df0a;
+    font-size: 50px;
+    font-weight: 400;
+}
+.caja_de_texto .cursos_programacion, .cursos_ia, .cursos_data, .cursos_ofimatica, .cursos_herramientas{
+    width: 95%;
+    display: flex;
+    justify-content: center;
+    flex-direction:row;
+    /* background-color: #d1df0a; */
+    gap: 1.5%;
+}
+.caja_de_texto .cursos_programacion .curso1, .curso2,
+.caja_de_texto .cursos_ia .curso1, .curso2,
+.caja_de_texto .cursos_data .curso1, .curso2,
+.caja_de_texto .cursos_ofimatica .curso1, .curso2,
+.caja_de_texto .cursos_herramientas .curso1, .curso2{
+    position: relative;
+    width: 46%;
+    padding: 0px 30px 30px 30px;
+    background-color:#1a1a3acb;
+    border-radius: 8px;
+    margin: 2%;
+}
+.caja_de_texto .cursos_programacion .curso1:hover, .curso2:hover,
+.caja_de_texto .cursos_ia .curso1:hover, .curso2:hover,
+.caja_de_texto .cursos_data .curso1:hover, .curso2:hover,
+.caja_de_texto .cursos_ofimatica .curso1:hover, .curso2:hover,
+.caja_de_texto .cursos_herramientas .curso1:hover, .curso2:hover{
+    background: #1e1e3ddc;
+}
+
+.cursos_programacion .curso1 img{
+    width: 55px;
+    position:relative;
+    top: 50px;
+    left: 68px;
+}
+.cursos_programacion .curso1 h3{
+    /* background-color: #00eded; */
+    width: 80%;
+    color: rgb(0, 255, 13);
+    font-size: 25px;
+    font-weight: 400;
+    margin-bottom: 10%;
+    text-align: right;
+}
+.cursos_programacion .curso2 img{
+    width: 45px;
+    position:relative;
+    top: 47px; 
+    left: 50px;
+}
+.cursos_programacion .curso2 h3{
+    /* background-color: #00eded; */
+    width: 88%;
+    color: rgb(0, 225, 255);
+    font-size: 25px;
+    font-weight: 400;
+    margin-bottom: 10%;
+    text-align: right;
+}
+.cursos_programacion .curso1, .curso2, 
+.cursos_ia .curso1, .curso2,
+.cursos_data,
+.cursos_ofimatica .curso1, .curso2,
+.cursos_herramientas .curso1, .curso2 p{
+    color: white;
+    text-align: justify;
+    font-weight: 300;
+    
+}
+.caja_de_texto .titulo_ia{
+    width: 40%;
+    display: flex;
+    /* background-color: #40e2e2; */
+    text-align: left;
+    margin-right: 55%;
+    margin-bottom: 2%;
+    color: rgb(255, 0, 21);
+    font-size: 50px;
+    font-weight: 400;
+}
+
+.cursos_ia .curso1 img{
+    width: 50px;
+    position:relative;
+    top: 45px;
+    left: 68px;
+}
+.cursos_ia .curso1 h3{
+    /* background-color: #00eded; */
+    width: 81%;
+    color: rgb(255, 217, 0);
+    font-size: 25px;
+    font-weight: 400;
+    margin-bottom: 10%;
+    text-align: right;
+}
+.cursos_ia .curso2 img{
+    width: 50px;
+    position:relative;
+    top: 45px; 
+    left: 100px;
+}
+.cursos_ia .curso2 h3{
+    /* background-color: #00eded; */
+    width: 73%;
+    color: rgb(255, 0, 242);
+    font-size: 25px;
+    font-weight: 400;
+    margin-bottom: 10%;
+    text-align: right;
+}
+.caja_de_texto .titulo_data{
+    width: 40%;
+    display: flex;
+    /* background-color: #40e2e2; */
+    text-align: left;
+    margin-right: 55%;
+    margin-bottom: 2%;
+    color: #df7bfd;
+    font-size: 50px;
+    font-weight: 400;
+}
+.cursos_data .curso1 img{
+    width: 50px;
+    position:relative;
+    top: 45px;
+    left: 57px;
+}
+.cursos_data .curso1 h3{
+    /* background-color: #00eded; */
+    width: 86%;
+    color: rgb(0, 195, 255);
+    font-size: 25px;
+    font-weight: 400;
+    margin-bottom: 10%;
+    text-align: right;
+}
+.cursos_data .curso2 img{
+    width: 50px;
+    position:relative;
+    top: 45px; 
+    left: 68px;
+}
+.cursos_data .curso2 h3{
+    /* background-color: #00eded; */
+    width: 81%;
+    color: rgb(0, 255, 85);
+    font-size: 25px;
+    font-weight: 400;
+    margin-bottom: 10%;
+    text-align: right;
+}
+.caja_de_texto .titulo_ofimatica{
+    width: 40%;
+    display: flex;
+    /* background-color: #40e2e2; */
+    text-align: left;
+    margin-right: 55%;
+    margin-bottom: 2%;
+    color: #4977ff;
+    font-size: 50px;
+    font-weight: 400;
+}
+.cursos_ofimatica .curso1 img{
+    width: 54px;
+    position:relative;
+    top: 50px;
+    left: 115px;
+}
+.cursos_ofimatica .curso1 h3{
+    /* background-color: #00eded; */
+    width: 73%;
+    color: rgb(208, 255, 0);
+    font-size: 25px;
+    font-weight: 400;
+    margin-bottom: 10%;
+    text-align: right;
+}
+.cursos_ofimatica .curso2 img{
+    width: 50px;
+    position:relative;
+    top: 45px; 
+    left: 140px;
+}
+.cursos_ofimatica .curso2 h3{
+    /* background-color: #00eded; */
+    width: 67%;
+    color: rgb(0, 255, 221);
+    font-size: 25px;
+    font-weight: 400;
+    margin-bottom: 10%;
+    text-align: right;
+}
+.caja_de_texto .titulo_herramientas{
+    width: 50%;
+    display: flex;
+    /* background-color: #40e2e2; */
+    right: 30px;
+    margin-right: 45%;
+    margin-bottom: 2%;
+    color: #52ee0a;
+    font-size: 50px;
+    font-weight: 400;
+}
+.cursos_herramientas .curso1 img{
+    width: 52px;
+    position:relative;
+    top: 50px;
+    left: 78px;
+}
+.cursos_herramientas .curso1 h3{
+    /* background-color: #00eded; */
+    width: 79%;
+    color: rgb(0, 255, 242);
+    font-size: 25px;
+    font-weight: 400;
+    margin-bottom: 10%;
+    text-align: right;
+}
+.cursos_herramientas .curso2 img{
+    width: 50px;
+    position:relative;
+    top: 45px; 
+    left: 102px;
+}
+.cursos_herramientas .curso2 h3{
+    /* background-color: #00eded; */
+    width: 76%;
+    color: rgb(255, 0, 170);
+    font-size: 25px;
+    font-weight: 400;
+    margin-bottom: 10%;
+    text-align: right;
+}
+
+
+.btn_inscribirme {
+    display: flex;
+    padding: 12px 25px;
+    background-color: #007BFF; 
+    color: #fff;
+    font-size: 18px;
+    font-weight: 400;
+    text-decoration: none;
+    border-radius: 6px;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    margin-top: 6%;
+    margin-bottom: 3%;
+    justify-content: center;
+}
+
+.btn_inscribirme:hover {
+    background-color: #005fa3; 
+    transform: scale(1.01);
+}
+
+footer{
+    position: relative;
+    display: flex;
+    background-color:black;
+    height: 90px;
+    justify-content: center;
+}
+footer nav{
+    display: flex;
+    align-items: center;
+}    
+footer img{
+    height: 60px;
+}
+footer img:hover{
+    transform: scale(1.2);
+}

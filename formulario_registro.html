@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es" translate="no">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro</title>
+    <link class="icono" rel="shortcut icon" href="imagenes/logo_src_icono.png" alt="Imagen del Logo de Src">
+    <link rel="stylesheet" href="styles/formulario_registro.css">
+</head>
+
+<body>
+    <main>
+        <div class="logo">
+            <a href="index.html"> <img src="imagenes/logo src.png" alt=""></a>
+            
+        </div>
+        <!-- FORMULARIO DE REGISTRO -->
+        <div class="registro_container">
+            
+            <h2>Crea tu cuenta</h2>
+
+            <form>
+                <label for="nombres">Nombres</label>
+                <input type="text" id="nombres" name="nombres" placeholder="Ingresa tus nombres">
+                
+                <label for="apellidos">Apellidos</label>
+                <input type="text" id="apellidos" name="apellidos" placeholder="Ingresa tus apellidos">
+                
+                <label for="cedula">Cédula</label>
+                <input type="text" id="cedula" name="cedula" placeholder="Ingresa tu número de cédula">
+                
+                <label for="email">Correo electrónico</label>
+                <input type="email" id="email" name="email" placeholder="Ingresa tu correo">
+                
+                <label for="departamento">Departamento</label>
+                <select id="departamento" name="departamento"></select>
+                
+                <label for="password">Contraseña</label>
+                <input type="password" id="password" name="contraseña" placeholder="Crea tu contraseña">
+                <span  class="ojo" onclick="togglePassword()">👁</span>
+
+                <button ><a href="cursos.html"> Crear cuenta</button>
+            </form>
+        </div>
+        <script src="scripts/formulario_registro.js" defer></script>
+    </main>
+
+</body>
+</html>

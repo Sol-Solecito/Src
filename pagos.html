@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es" translate="no">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pago</title>
+    <link class="icono" rel="shortcut icon" href="imagenes/logo_src_icono.png" alt="Imagen del Logo de Src">
+    <link rel="stylesheet" href="styles/pagos.css">
+</head>
+<body>
+    <header> <!-- logo inicio -->
+        <div class="logo">
+            <a href="index.html"><img src="imagenes/logo src.png" alt="Imagen del logo Src"></a>
+        </div> 
+
+    </header>  
+            
+    <main>
+        <div class="formulario_pago">
+            <h2>Formulario de Pago</h2>
+
+            <form action="procesar_pago.php" method="post" class="form_pago">
+                <label for="nombre">Nombre completo</label>
+                <input type="text" id="nombre" name="nombre" placeholder="Ingresa tu nombre completo" required>
+
+                <label for="email">Email de la cuenta</label>
+                <input type="email" id="email" name="email" placeholder="Ingresa tu email" required>
+
+                <label for="metodo">Método de pago</label>
+                <select id="metodo" name="metodo" required>
+                    <option value="">Selecciona un método de pago</option>
+                    <option value="pse">PSE</option>
+                    <option value="nequi">Nequi</option>
+                    <option value="daviplata">Daviplata</option>
+                    <option value="tarjeta">Tarjeta de crédito/débito</option>
+                    <option value="efecty">Efecty</option>
+                </select>
+                <a href="contenido.html">Confirmar pago</a>
+                <!-- <button type="submit">Confirmar pago</button> -->
+            </form>
+
+        </div>
+        <div class="logos">
+            <img src="imagenes/logopse.jpg" alt="Imagen Logo de Pse">
+            <img src="imagenes/logonequi.png" alt="Imagen Logo de Nequi">
+            <img src="imagenes/logodavi.png" alt="Imagen Logo de Daviplata">
+            <img src="imagenes/logotarjeta.jpg" alt="Imagen de tarjetas">
+            <img src="imagenes/logoefecty.png" alt="Imagen Logo de Efecty">
+        </div>
+    </main>
+</body>
+</html>

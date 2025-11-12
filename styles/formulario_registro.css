@@ -1,0 +1,154 @@
+*{
+  padding: 0;
+  margin:0;
+}
+main{
+  display: flex;
+  position: relative;
+  background-image: url(../imagenes/fondo.jpg);
+  background-position:center center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+  height: 100%;
+  width: 100%;
+  
+}
+main::before{
+  content:"";
+  position:absolute;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0,0,0,0.9);
+}
+.logo img{
+  position: relative;
+  width: 100px;
+  top: 5%;
+  left:  45%;
+  /* background-color: #007BFF; */
+}
+
+.registro_container {
+  position: relative;
+  background-color: #11191f;
+  padding-top: 1.5%;
+  padding-left: 3%;
+  padding-right: 3%;
+  padding-bottom: 1.5%;
+  border-radius: 12px;
+  width: 40%;
+  margin: 15px;
+  left:  19%;
+  color: #fffcfc;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.4);
+}
+
+.registro_container h2 {
+  text-align: center;
+  color:#fffcfc;
+  font-size: 23px;
+  font-weight: 500;
+  margin-bottom: 30px;
+}
+
+.registro_container label {
+  display: block;
+  font-size: 15px;
+  color: #fffcfc;
+  margin-bottom: 2%;
+}
+
+.registro_container input,
+.registro_container select {
+  width: 93%;
+  height: 45px;
+  padding-left: 20px;
+  padding-right: 20px;
+  margin-bottom: 20px;
+  border-radius: 6px;
+  border:none;
+  background: rgb(48, 62, 71);
+  color:  #fffcfc;
+  font-size: 14px;
+  outline: none;
+  transition: all 0.3s ease; 
+}
+.registro_container input:-webkit-autofill {
+  -webkit-box-shadow: 0 0 0px 1000px rgb(48, 62, 71) inset !important; 
+  -webkit-text-fill-color: #fff !important;
+  caret-color: #fff !important;   
+  border-radius: 6px;
+  transition: background-color 9999s ease-in-out 0s !important;
+}
+::placeholder{
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 15px;
+  font-weight: 300;
+  color: #fffcfc70;
+}
+.registro_container select {
+  width: 100%;
+  height: 50px;
+  padding: 10px;
+  margin-bottom: 15px;
+  border-radius: 6px;
+  background: rgb(48, 62, 71);  
+  color: #fffcfc;
+  font-size: 14px;
+  
+}
+.registro_container select option {
+  background: #1e2a32;  
+  color: #fffcfc; 
+  padding: 8px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.registro_container input:focus,
+.registro_container select:focus {
+  background-color: #34495ea8;
+}
+.contraseña_container{
+  position: relative;
+  width: 10%;
+  background-color: aqua;
+}
+.ojo{
+  position: absolute;
+  right: 55px;
+  top: 611px;
+  transform: translateY(-50%);
+  cursor: pointer;
+  font-size: 28px;
+  color: #fffefe;
+}
+.ojo:hover{
+  color:  #0bffff;
+}
+
+.registro_container button {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  height: 45px;
+  padding: 8px;
+  background:  #007BFF;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  margin-top: 4%;
+}
+.registro_container button a{
+  text-decoration: none;
+  color: white;
+  font-size: 22px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-weight: 600;
+}
+
+.registro_container button:hover {
+  background: #0056b3;
+  transform: scale(1.01);
+}

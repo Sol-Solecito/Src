@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es" translate="no">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link class="icono" rel="shortcut icon" href="imagenes/logo_src_icono.png" alt="Imagen del Logo de Src">
+    <link rel="stylesheet" href="styles/login.css">
+</head>
+
+<body>
+    <main> 
+        <div class="logo">
+            <a href="index.html"> <img src="imagenes/logo src.png" alt=""></a>
+            
+        </div>
+        <div class="login_container">
+            <h2>Inicia Sesión</h2>
+            <form>
+                <h3>Usuario</h3>
+                <input type="text" id="cedula" name="cedula" placeholder="Ingrese su número de identificación">
+                
+                <h3>Contraseña</h3>
+                <input type="password" id="password" name="contraseña" placeholder="Ingrese su contraseña ">
+                <span class="ojo" onclick="togglePassword()">👁</span>
+
+                <h4>¿Olvidaste tu contraseña?</h4>
+                
+                <div class="boton"> 
+                    <a href="cursos.html"> Iniciar Sesión</a>
+                </div>
+                <h5>¿No tienes una cuenta? <a href="formulario_registro.html"><strong><br>Regístrate gratis</strong></a></h5>
+
+            </form>
+        </div>
+    
+    </main>
+    <script src="scripts/login.js" defer></script>
+</body>
+</html>
